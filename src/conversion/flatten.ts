@@ -1,3 +1,14 @@
+/*
+ * Copyright 2014-2017 by
+ *  Jim Fowler <kisonecat@gmail.com>
+ *  Duane Nykamp <nykamp@umn.edu>
+ *
+ * Derived from release 2.0.0-alpha26 of the math-expressions library
+ * (https://github.com/kisonecat/math-expressions), which is licensed under GPL-3.0 or Apache-2.0.
+ * Used here under the Apache License, Version 2.0 (see NOTICE in this repository), and changed
+ * for this package.
+ */
+
 import { get_tree } from "./util";
 
 export var is_associative = {

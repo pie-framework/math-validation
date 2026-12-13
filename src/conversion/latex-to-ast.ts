@@ -4,27 +4,18 @@ import { flatten } from "./flatten";
 import { logger } from "../log";
 
 const log = logger("mv:latex-to-ast");
-// UPDATETHIS: Delete or change to new license & package name
 
 /*
- * recursive descent parser for math expressions
+ * Recursive descent parser for math expressions.
  *
  * Copyright 2014-2017 by
  *  Jim Fowler <kisonecat@gmail.com>
  *  Duane Nykamp <nykamp@umn.edu>
  *
- * This file is part of a math-expressions library
- *
- * math-expressions is free software: you can redistribute
- * it and/or modify it under the terms of the GNU General Public
- * License as published by the Free Software Foundation, either
- * version 3 of the License, or at your option any later version.
- *
- * math-expressions is distributed in the hope that it
- * will be useful, but WITHOUT ANY WARRANTY; without even the implied
- * warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
- * See the GNU General Public License for more details.
- *
+ * Derived from release 2.0.0-alpha26 of the math-expressions library
+ * (https://github.com/kisonecat/math-expressions), which is licensed under GPL-3.0 or Apache-2.0.
+ * Used here under the Apache License, Version 2.0 (see NOTICE in this repository), and changed
+ * for this package.
  */
 
 // UPDATETHIS: Is this grammar still correct?
