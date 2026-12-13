@@ -45,7 +45,7 @@
     "@types/minimist": "^1.2.0",
     "debug": "^4.3.1",
     "fs-extra": "^9.0.1",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "jest": "^26.4.2",
     "jest-diff": "^26.4.2",
     "jest-silent-reporter": "^0.2.1",
