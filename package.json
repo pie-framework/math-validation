@@ -7,7 +7,8 @@
   "types": "lib/index.d.ts",
   "prepublish": "tsc",
   "files": [
-    "lib"
+    "lib",
+    "NOTICE"
   ],
   "scripts": {
     "build": "rollup -c",
@@ -18,7 +19,7 @@
     "demo": "yarn rollup -c rollup.config.js && serve docs",
     "semantic-release": "yarn tsc && semantic-release"
   },
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "lodash": "^4.17.21",
     "mathjs": "^9.4.2"
